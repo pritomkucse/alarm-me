@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy – Alarm Me</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            color: #222;
+            line-height: 1.7;
+            background: #f9f9f9;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 48px 24px;
+            background: #fff;
+            min-height: 100vh;
+        }
+        h1 { font-size: 2rem; color: #20315F; margin-bottom: 6px; }
+        .subtitle { color: #666; font-size: 0.9rem; margin-bottom: 36px; }
+        h2 { font-size: 1.15rem; color: #20315F; margin: 32px 0 10px; border-left: 4px solid #AD40AF; padding-left: 12px; }
+        p { margin-bottom: 12px; }
+        ul { padding-left: 22px; margin-bottom: 12px; }
+        ul li { margin-bottom: 6px; }
+        a { color: #AD40AF; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .permission-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.92rem; }
+        .permission-table th { background: #20315F; color: #fff; text-align: left; padding: 10px 14px; }
+        .permission-table td { padding: 9px 14px; border-bottom: 1px solid #eee; vertical-align: top; }
+        .permission-table tr:nth-child(even) td { background: #f5f5f5; }
+        footer { margin-top: 48px; font-size: 0.82rem; color: #999; border-top: 1px solid #eee; padding-top: 16px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">App: <strong>Alarm Me</strong> &nbsp;|&nbsp; Last updated: April 5, 2026</p>
+
+    <p>
+        This Privacy Policy describes how <strong>Alarm Me</strong> ("we", "our", or "the app") handles your
+        information. We are committed to protecting your privacy. Please read this policy carefully.
+    </p>
+
+    <!-- 1 -->
+    <h2>1. What Alarm Me Does</h2>
+    <p>
+        Alarm Me is an Android alarm application that allows you to schedule alarms and requires you to
+        complete assigned tasks (such as math challenges or pattern locks) before an alarm can be dismissed.
+        The app also includes timers, stopwatches, quick alarms, alarm history logs, and customizable themes.
+    </p>
+
+    <!-- 2 -->
+    <h2>2. Data We Collect</h2>
+    <p>We collect only the minimum data necessary to operate the app.</p>
+
+    <p><strong>Data stored locally on your device:</strong></p>
+    <ul>
+        <li>Alarm configurations (time, label, repeat days, ringtone, task settings)</li>
+        <li>Alarm history and missed alarm logs</li>
+        <li>App preferences and theme settings</li>
+    </ul>
+    <p>
+        This data is stored in a local SQLite database on your device and is never transmitted to our servers.
+    </p>
+
+    <p><strong>Data collected via third-party services:</strong></p>
+    <ul>
+        <li>
+            <strong>Google AdMob</strong> — serves advertisements within the app. AdMob may collect device
+            identifiers, IP address, and usage data to deliver relevant ads. See
+            <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.
+        </li>
+        <li>
+            <strong>Firebase Cloud Messaging (FCM)</strong> — used to send push notifications (e.g., reminders
+            or app updates). FCM processes a device registration token but does not collect personally identifiable
+            information on our behalf.
+        </li>
+        <li>
+            <strong>Firebase Firestore</strong> — used to store anonymised app activity data (e.g., feature usage
+            analytics). We do not store your name, email, or any personally identifiable information in Firestore.
+        </li>
+    </ul>
+    <p>
+        Firebase services are provided by Google. See
+        <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy &amp; Security</a>.
+    </p>
+
+    <!-- 3 -->
+    <h2>3. Permissions Explained</h2>
+    <p>
+        The app requests the following Android permissions. Each is used solely for alarm functionality and
+        is not used to collect or share personal data.
+    </p>
+
+    <table class="permission-table">
+        <tr>
+            <th>Permission</th>
+            <th>Why it is needed</th>
+        </tr>
+        <tr>
+            <td>INTERNET</td>
+            <td>Required to load ads (AdMob) and sync with Firebase services.</td>
+        </tr>
+        <tr>
+            <td>VIBRATE</td>
+            <td>Vibrates the device when an alarm fires.</td>
+        </tr>
+        <tr>
+            <td>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</td>
+            <td>
+                Schedules alarms at the precise time you set. Without this, alarms may be delayed by
+                Android's battery optimisation.
+            </td>
+        </tr>
+        <tr>
+            <td>FOREGROUND_SERVICE / FOREGROUND_SERVICE_MEDIA_PLAYBACK</td>
+            <td>Runs the alarm ringtone as a foreground service so it continues playing reliably.</td>
+        </tr>
+        <tr>
+            <td>WAKE_LOCK</td>
+            <td>Keeps the CPU awake long enough for the alarm to fire when the screen is off.</td>
+        </tr>
+        <tr>
+            <td>POST_NOTIFICATIONS</td>
+            <td>Displays alarm notifications on Android 13 and above.</td>
+        </tr>
+        <tr>
+            <td>USE_FULL_SCREEN_INTENT</td>
+            <td>
+                Shows the alarm dismiss screen on the lock screen when the phone is locked, so you can
+                see and dismiss the alarm without unlocking.
+            </td>
+        </tr>
+        <tr>
+            <td>SYSTEM_ALERT_WINDOW</td>
+            <td>
+                Displays the alarm screen over other apps or the lock screen when the phone is asleep,
+                ensuring the alarm is always visible.
+            </td>
+        </tr>
+        <tr>
+            <td>RECEIVE_BOOT_COMPLETED</td>
+            <td>Re-schedules your alarms automatically after the device is restarted.</td>
+        </tr>
+        <tr>
+            <td>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</td>
+            <td>
+                Requests exclusion from Android battery optimisation so alarms are not silenced in the
+                background on devices with aggressive power management.
+            </td>
+        </tr>
+        <tr>
+            <td>MODIFY_AUDIO_SETTINGS</td>
+            <td>Adjusts the alarm volume when the alarm plays.</td>
+        </tr>
+        <tr>
+            <td>WRITE_EXTERNAL_STORAGE (Android ≤ 9 only)</td>
+            <td>Used on older Android versions to access custom ringtones stored on the device.</td>
+        </tr>
+    </table>
+
+    <!-- 4 -->
+    <h2>4. Advertising</h2>
+    <p>
+        Alarm Me displays ads powered by <strong>Google AdMob</strong>. Google uses cookies and device
+        identifiers to serve personalised ads based on your interests. You can opt out of personalised
+        ads at any time through your device settings:
+        <br />
+        <em>Settings → Google → Ads → Opt out of Ads Personalisation</em>
+    </p>
+    <p>
+        We do not control the content of ads or the data Google collects for advertising purposes.
+        Please review <a href="https://policies.google.com/technologies/ads" target="_blank">
+        Google's Advertising Policies</a> for more information.
+    </p>
+
+    <!-- 5 -->
+    <h2>5. Data Sharing</h2>
+    <p>We do not sell, trade, or rent your personal information to third parties. Data may be shared only:</p>
+    <ul>
+        <li>With Google (AdMob / Firebase) as described above, under their own privacy policies.</li>
+        <li>If required by law or to protect our legal rights.</li>
+    </ul>
+
+    <!-- 6 -->
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>
+        All alarm data is stored locally on your device. You can delete it at any time by clearing
+        the app's data via <em>Settings → Apps → Alarm Me → Clear Data</em>, or by uninstalling the app.
+    </p>
+    <p>
+        Any anonymised activity data held in Firebase Firestore is retained for up to 12 months
+        and is then automatically deleted.
+    </p>
+
+    <!-- 7 -->
+    <h2>7. Children's Privacy</h2>
+    <p>
+        Alarm Me is not directed at children under the age of 13. We do not knowingly collect personal
+        information from children. If you believe a child has provided us with personal data,
+        please contact us and we will delete it promptly.
+    </p>
+
+    <!-- 8 -->
+    <h2>8. Security</h2>
+    <p>
+        We take reasonable technical measures to protect the data within the app. All alarm data
+        remains on your device and is not transmitted to our servers. Third-party services (Google)
+        use industry-standard security practices.
+    </p>
+
+    <!-- 9 -->
+    <h2>9. Changes to This Policy</h2>
+    <p>
+        We may update this Privacy Policy from time to time. Any changes will be reflected on this
+        page with an updated date. Continued use of the app after changes constitutes acceptance of
+        the updated policy.
+    </p>
+
+    <!-- 10 -->
+    <h2>10. Contact Us</h2>
+    <p>
+        If you have any questions or concerns about this Privacy Policy, please contact us at:<br />
+        <!-- TODO: Replace with your actual contact email -->
+        <a href="mailto:pritom.app@gmail.com">pritom.app@gmail.com</a>
+    </p>
+
+    <footer>
+        &copy; 2026 Alarm Me. All rights reserved.
+    </footer>
+
+</div>
+</body>
+</html>
